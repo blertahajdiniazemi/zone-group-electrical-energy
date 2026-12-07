@@ -7,6 +7,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var CFG = window.ZONE_CONFIG || {};
   var T   = CFG.TEXT || {};
@@ -545,23 +548,23 @@
        handed to the visitor's own mail client, and kept on screen so
        it can be copied if that does not open. */
     var lines = [
-      "Kërkesë për ofertë — Zone Electrical & Energy",
+      zgT("Kërkesë për ofertë — Zone Electrical & Energy"),
       "",
-      "Emri: " + name,
-      "Telefoni: " + phone,
-      email ? "Email: " + email : null,
-      city ? "Vendndodhja: " + city : null,
-      "Lloji i objektit: " + object,
-      "Shërbimet: " + picked.join(", "),
+      zgT("Emri: ") + name,
+      zgT("Telefoni: ") + phone,
+      email ? zgT("Email: ") + email : null,
+      city ? zgT("Vendndodhja: ") + city : null,
+      zgT("Lloji i objektit: ") + object,
+      zgT("Shërbimet: ") + picked.join(", "),
       "",
-      message ? "Përshkrimi:" : null,
+      message ? zgT("Përshkrimi:") : null,
       message || null
     ].filter(Boolean);
 
     var text = lines.join("\n");
 
     window.location.href = "mailto:" + EMAIL +
-      "?subject=" + encodeURIComponent("Kërkesë për ofertë — " + name) +
+      "?subject=" + encodeURIComponent(zgT("Kërkesë për ofertë — ") + name) +
       "&body=" + encodeURIComponent(text);
 
     showSent(text);
