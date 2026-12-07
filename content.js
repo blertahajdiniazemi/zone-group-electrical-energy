@@ -328,9 +328,9 @@ const formText = {
   labelServices: "Çfarë ju nevojitet",
   labelMessage:  "Përshkrimi i nevojës",
 
-  phName:    "p.sh. EMRI MBIEMRI",
-  phPhone:   "+383 4_ ___ ___",
-  phEmail:   "emri@shembull.com",
+  phName:    "Emri dhe mbiemri",
+  phPhone:   "+383 4X XXX XXX",
+  phEmail:   "emri@kompania.com",
   phCity:    "p.sh. Prishtinë",
   phMessage: "Përshkruani shkurt objektin, gjendjen aktuale dhe çfarë dëshironi të arrini.",
   phObject:  "Zgjidhni llojin e objektit",
