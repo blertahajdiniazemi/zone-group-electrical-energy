@@ -1,3 +1,5 @@
+/*! Copyright © 2026 Zone Group. All rights reserved.
+    No copying, modification or reuse without written permission. See LICENSE. */
 /* =====================================================================
    ZONE ELECTRICAL & ENERGY — ENGLISH DICTIONARY (SQ → EN)
    ---------------------------------------------------------------------
