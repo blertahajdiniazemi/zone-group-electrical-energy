@@ -528,7 +528,9 @@
 </div>
 
 <script src="content.js"></script>
-<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_CONFIG);</script>
+<!-- Form hints (phName, phPhone, phEmail) are left in Albanian here and
+     translated on the page, where the placeholder dictionary applies. -->
+<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_CONFIG, { skip: ["phName", "phPhone", "phEmail"] });</script>
 <script src="app.js"></script>
 <script src="current.js"></script>
 <script src="zg/zg-nav.js" data-company="electrical"></script>

@@ -312,8 +312,6 @@ window.ZGI18N && ZGI18N.add({
     "Vendndodhja": "Location",
     "Çfarë ju nevojitet": "What you need",
     "Përshkrimi i nevojës": "Description of your needs",
-    "p.sh. EMRI MBIEMRI": "e.g. FULL NAME",
-    "emri@shembull.com": "name@example.com",
     "p.sh. Prishtinë": "e.g. Prishtina",
     "Përshkruani shkurt objektin, gjendjen aktuale dhe çfarë dëshironi të arrini.": "Briefly describe the building, its current state and what you want to achieve.",
     "Zgjidhni llojin e objektit": "Select the building type",
@@ -341,6 +339,15 @@ window.ZGI18N && ZGI18N.add({
     "Shërbimet:": "Services:",
     "Përshkrimi:": "Description:",
     "Kërkesë për ofertë —": "Quote request —"
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Illustrations that contain Albanian words */
   assets: {

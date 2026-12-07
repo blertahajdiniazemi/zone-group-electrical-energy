@@ -415,7 +415,7 @@
       '<form id="quoteForm" novalidate>' +
         '<div class="field-row">' +
           '<div class="fieldgrp" data-for="name">' +
-            '<label for="f-name">' + esc(FT.labelName) + '</label>' +
+            '<label for="f-name">' + esc(FT.labelName) + ' <span>*</span></label>' +
             '<input class="input" id="f-name" name="name" type="text" autocomplete="name" placeholder="' + esc(FT.phName) + '">' +
             '<span class="err" id="e-name"></span>' +
           '</div>' +
